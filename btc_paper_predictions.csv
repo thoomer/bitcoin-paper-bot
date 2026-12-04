@@ -1,3 +1,4 @@
 settled_at_utc,signal,entry_price,exit_price,price_change_pct,result,stake_usd,net_pnl_usd,illustrative_payout_multiplier
 2026-12-04T05:37:55.745588+00:00,OVER,51699.47,51622.75,-0.14840,LOSS,1.00,-1.00,1.90
 2026-12-04T07:59:35.931700+00:00,UNDER,50251.31,50484.97,0.46498,LOSS,1.00,-1.00,1.90
+2026-12-04T10:02:08.636498+00:00,UNDER,50424.43,50465.44,0.08133,LOSS,1.00,-1.00,1.90
